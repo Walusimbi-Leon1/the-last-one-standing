@@ -1,0 +1,23 @@
+{
+  "title": "The Last One Standing",
+  "subtitle": "One Hundred Souls. One Island. Ten Million Dollars.",
+  "genre": "Competition / Survival Thriller",
+  "author": "Walusimbi Leon (SGSS)",
+  "description": "One hundred strangers are dropped on a forgotten Pacific island with nothing but the clothes on their backs and a single rule: outlast everyone else. Each dawn the weakest link is voted into the ocean. Food, shelter, and alliances are the only currency. The last contestant standing walks away with ten million dollars — if the island doesn't break them first. A brutal, addictive saga of loyalty, betrayal, and the price of survival.",
+  "style": "Cinematic, pulse-pounding prose in the style of a high-budget reality elimination show crossed with literary thriller. Short chapters, shifting POVs, cliffhanger beats. Mr. Beast energy with real emotional stakes.",
+  "characters": "Mara Cole (ex-army medic, plays the long game), Dax Okonkwo (charming grifter who buys loyalty), Little Wing (16-year-old stowaway nobody remembers volunteering), The Accountant (quiet strategist tracking every vote), Soledad Reyes (firebrand who refuses to lie). 100 contestants total, each with a secret worth more than the prize.",
+  "setting": "A lawless private island 'Erebus' owned by a masked billionaire, ringed by sharks and camera drones. Jungle, salt flats, and a glowing lighthouse that signals each elimination.",
+  "notes": "Emphasize the Mr. Beast-style spectacle: impossible challenges, outrageous prizes, real eliminations. Keep the competition fair-but-savage and the characters human.",
+  "chapterTitle": "Chapter",
+  "mdFiles": [
+    "book.md"
+  ],
+  "htmlFiles": [
+    "book.html"
+  ],
+  "indexInject": null,
+  "mdHeadingLevel": 2,
+  "targetWords": 2000,
+  "apiTimeoutMs": 600000,
+  "maxTokens": 16384
+}
