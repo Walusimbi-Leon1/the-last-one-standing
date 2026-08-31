@@ -152,5 +152,141 @@ In the bay below, Dax surfaced—alive, swimming strong, waving at the drones li
 
 "See you at dawn," the voice said. "The next vote will be interesting."
 
+## Chapter 47: The Red Eye
+
+Mara hung in the harness, swaying like a carcass in a slaughterhouse, watching Dax swim through the shark-infested bay with the casual grace of a man taking a morning dip. The fins circled him—bull sharks, at least six of them, their dorsal blades cutting the water like scythes. He didn't even seem to notice.
+
+Or maybe he did. Maybe that was the point.
+
+"Unbelievable," Greta spat, dangling twenty yards away. Her face was still white from the reel-in, her scarred knuckles bleeding where she'd scraped them against the rocks during her ascent. "That son of a bitch knew the whole time."
+
+The stranger was already descending from his ledge, moving down the cliff face with the economy of a man who'd spent his life in hard places. He didn't look at anyone. He just vanished into the treeline.
+
+The phone crackled again. "Contestants, please return to the beach for debriefing. The Skyfall was merely a warm-up. The real game begins tomorrow."
+
+"Warm-up," Little Wing repeated. She was still limp in her harness, but her voice was steady. She sounded more tired than scared, which somehow made it worse. "Dropping us a thousand feet was a warm-up."
+
+Mara didn't answer. She was watching the drones—six of them, hovering in a loose formation, their red recording lights blinking like judgment. One of them had followed the stranger into the jungle. Another was locked on Dax, who had reached the shore and was wringing out his shirt, laughing at something only he could hear.
+
+The cable lowered her to the beach. Her boots hit sand. For a moment, her knees buckled, and she had to catch herself before she went down in front of everyone.
+
+The crowd had gathered at the waterline—the remaining ninety-four contestants, spread along the beach in loose clusters, watching the six of them descend like birds shot from the sky. Some looked relieved. Some looked terrified. Most just looked hungry.
+
+Dax bounded up the beach, water streaming off him, arms wide. "Did you see that? Did you *see* that? The sharks didn't even come near me. I'm blessed. I'm *untouchable*."
+
+"Or you're a liar," Soledad said, stepping into his path. Her arms were crossed, her dark eyes burning. "You didn't know anything. You just got lucky."
+
+Dax's grin didn't waver. "Luck is a currency, Soledad. I spend it wisely."
+
+"You didn't press the button."
+
+"Correct."
+
+"You fell into a bay full of sharks."
+
+"Correct again."
+
+"And you expect us to believe you *knew* the sharks wouldn't bite?"
+
+Dax stepped closer to her, close enough that the water from his shirt dripped onto her bare feet. "I didn't know they wouldn't bite. I knew they *couldn't*. Sharks don't attack moving targets in murky water. They go for the dying, the wounded, the panicked." He tapped his temple. "It's not magic. It's science. A man who doesn't panic is invisible to a shark."
+
+Soledad's jaw tightened. She didn't back down, but Mara could see the flicker of uncertainty in her eyes. Dax had just done something impossible, and he'd made it look easy. That was the most dangerous thing about him.
+
+The Accountant materialized beside Mara, his glasses fogged with sea spray. "The harnesses were rigged," he said quietly.
+
+Mara turned to look at him. "What?"
+
+"The release mechanism. When I pressed mine, I felt it—the cable didn't just reel me in. It retracted at a controlled speed, exactly calibrated to minimize injury. And when Dax hit the water, the drone followed him down, not up." He pushed his glasses up his nose. "I've been cataloging the equipment since we arrived. The drones are all programmed with the same core directives. But the one that followed Dax had a different flight path. It was protecting him."
+
+Mara felt a cold knot tighten in her stomach. "The game's rigged."
+
+"Not rigged," the Accountant said. "Curated. The billionaire doesn't care who wins. He cares about the *story*. And Dax is a better story than any of us."
+
+Little Wing appeared between them, her small face pale but fierce. "Then we change the story."
+
+The crowd was still buzzing when the phone crackled through the lighthouse speakers—a sound that had become as familiar as the surf, as hated as the dawn.
+
+"Attention, contestants. Please gather at the salt flats for the evening vote. The first elimination of the main game will take place in one hour."
+
+Mara looked toward the lighthouse. Its red eye was already pulsing, a slow blink against the darkening sky. She'd been on Erebus for six days. Six days of hunger and thirst and desperate alliances. Six days of watching people break.
+
+But this was the first time she'd actually seen the game decide to kill someone.
+
+The salt flats were a white desert at the island's center, cracked and crystalline, glittering under the floodlights like a field of broken glass. The contestants assembled in a loose circle, their shadows stretching long and thin across the salt. The drones hovered overhead, a constellation of red eyes.
+
+The masked billionaire appeared on a screen that rose from the salt—a massive LED wall that had been hidden beneath the surface, its face blank until now. The masked figure sat in a chair shaped like a throne, his voice modulated to a smooth, inhuman hum.
+
+"Welcome to the first official vote," he said. "The rules are simple. Each of you will receive a shell. Inside each shell is a stone. You will place your stone in one of the urns arranged around this circle. Each urn bears a name. The contestant with the most stones will be escorted to the lighthouse. At dawn, they will be released into the ocean."
+
+A murmur rippled through the crowd.
+
+"There is no secret ballot," the billionaire continued. "You will cast your votes openly, in front of everyone. We find it makes the decisions more... meaningful."
+
+Mara scanned the circle. The urns were arranged in a ring, each one a simple clay pot with a name scrawled across it in black marker. Her own name was there, along with Dax's, Soledad's, the Accountant's, Little Wing's, Greta's, and ninety-four others.
+
+The shells were distributed. Mara held hers in her palm—a small, white shell, smooth as a polished tooth. Inside, a single black stone.
+
+Dax was already moving. He walked to the urn marked with Soledad's name and dropped his stone in without hesitation. The sound it made was loud in the silence—a sharp little click that seemed to echo off the salt.
+
+Soledad's face went blank. She didn't react. She just watched Dax with those burning eyes, and Mara knew that whatever happened next, Soledad Reyes would never forgive him.
+
+The votes began to flow. A woman named Priya voted for a man who'd stolen her water on day two. A construction worker voted for the lawyer who'd mocked his accent. A teenage boy voted for Little Wing—"She's the weakest," he said, not meeting her eyes.
+
+Little Wing didn't flinch. She just stood there, holding her shell, waiting.
+
+Mara watched the stones pile up. Soledad's urn was filling fast—Dax had set the tone, and the crowd was following. But so was another name.
+
+The stranger. The man who hadn't introduced himself. His urn was filling too, faster than Soledad's. People were afraid of him. People always voted for what they feared.
+
+Mara looked at her own urn. It was nearly empty. Only a few stones sat at the bottom—the votes of people she'd helped, people she'd patched up, people she'd fed with her own meager rations. The long game was working. She was invisible, and invisibility was survival.
+
+But she couldn't stop thinking about the stranger. The way he'd fallen. The way he'd watched.
+
+When it was her turn, she walked to the circle. The crowd watched her. The drones watched her. The masked billionaire watched her from his screen.
+
+She looked at the urns. Soledad's was overflowing. The stranger's was close behind. And then she saw something that made her stop.
+
+Dax's urn was empty.
+
+Not a single stone.
+
+She looked at him across the circle. He was watching her with that grin, that knowing, infuriating grin. He was the most dangerous person on this island—a liar, a manipulator, a man who'd just stared down a bay full of sharks and smiled.
+
+But no one had voted for him.
+
+Because no one wanted to admit they were afraid of him.
+
+Mara turned to her own urn and dropped her stone in.
+
+Then she walked to Soledad's urn and dropped in the shell itself.
+
+The billionaire leaned forward on his screen. "An interesting choice, Mara Cole. You've cast your vote twice."
+
+"First vote was for me," Mara said. "Second was a message."
+
+"Which is?"
+
+She looked at Soledad, then at Dax, then at the lighthouse pulsing in the distance. "That we don't have to play the game the way you want us to play it."
+
+The billionaire was silent for a long moment. Then he laughed—a low, modulated chuckle that sent a chill down Mara's spine.
+
+"Beautiful," he said. "Truly beautiful. But I must correct one small misconception."
+
+The screen flickered. The names on the urns rearranged themselves, the letters shifting like sand.
+
+"We don't vote for the contestant we want to eliminate. We vote for the contestant we want to keep."
+
+Mara's blood went cold.
+
+"The rules of Erebus are simple," the billionaire said, his voice dripping with amusement. "The weakest link is voted into the ocean. But the strongest link is voted into the palace. Tonight, the contestant with the most stones wins immunity for the next seven days. The contestant with the *fewest* stones is eliminated."
+
+Dax's grin vanished.
+
+For the first time since the island, Mara saw something like fear flicker across his face.
+
+He looked at his empty urn.
+
+And the lighthouse began to blink.
+
 ---
 
