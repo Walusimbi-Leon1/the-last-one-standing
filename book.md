@@ -288,5 +288,113 @@ He looked at his empty urn.
 
 And the lighthouse began to blink.
 
+## Chapter 48 — The Empty Urn
+
+The silence that followed was a living thing, coiling through the salt flats like a serpent. Mara watched the color drain from Dax's face, watched his grin collapse into something raw and unguarded. The empty urn sat before him like a headstone.
+
+Soledad was the first to laugh.
+
+It wasn't a cruel laugh—it was the sound of a woman who'd been handed a loaded gun and told the safety was off. She walked to her own urn, overflowing with stones, and ran her fingers across the rim. "Seven days of immunity," she said, savoring each word. "You handed me that, Dax. You and your beautiful performance."
+
+Dax's jaw worked. He was already recalculating, already spinning—Mara could see it in the twitch of his fingers, the way his eyes darted across the crowd. But for once, the charm wasn't finding purchase. The people who'd followed him, who'd cheered his shark dive, who'd laughed at his jokes around the fire—they were looking at him the way you look at a man who's just discovered he's been holding a live grenade.
+
+The billionaire's voice purred through the speakers. "The tally is not yet complete. Please continue casting your votes. Remember: the strongest link is the one we keep. The weakest is the one we lose."
+
+Mara's mind was racing. She'd thrown her shell into Soledad's urn—a symbolic gesture, a message. But the rules had shifted beneath her feet. The vote wasn't about eliminating threats. It was about rewarding them. And she had just cast her vote for the most dangerous woman on the island.
+
+*Stupid. Stupid, stupid, stupid.*
+
+But even as the thought formed, she saw the Accountant moving through the crowd, his quiet voice murmuring to clusters of contestants. She caught fragments—"strategic alliance," "share the immunity," "we can't let the game divide us." He was playing a different angle entirely. He was trying to build a coalition that would vote together, keep each other alive, create a bloc that couldn't be broken.
+
+The stranger hadn't moved. He stood at the edge of the circle, still as a statue, his urn filling steadily with stones. People were voting for him—not because they wanted to keep him, but because they wanted to understand him. Fear and fascination were the same coin on Erebus.
+
+Little Wing approached Mara, her bare feet silent on the salt. "The teenager who voted for me," she said. "His name is Caleb. He's from Ohio. He has a little sister he's trying to save from a bad home situation. He's not a bad kid."
+
+Mara blinked. "How do you know all that?"
+
+"I asked him." Little Wing's face was unreadable. "People tell me things. I look small, so they don't think I'm listening. But I'm always listening."
+
+The girl's eyes were older than her face, older than her sixteen years, older than anything Mara had seen in a combat zone. She'd learned to read people the way soldiers learned to read terrain—by watching what moved, what hid, what died.
+
+"Dax is going to fall," Little Wing said. "The question is whether he takes anyone with him."
+
+The votes continued. Mara watched the urns fill with a terrible fascination. Greta, the ex-nurse who'd been hoarding antibiotics, was getting votes—people wanted her alive, wanted her skills. The construction worker who'd voted for the lawyer was now the one accumulating stones, his red face growing blotchy as he watched his name rise.
+
+And Dax's urn remained empty.
+
+The billionaire's screen flickered, showing a live tally. Numbers scrolled across the LED wall—names, percentages, a real-time graph of social capital. It was a spectacle, a game show, a blood sport. Mara could see the drones zooming in on faces, capturing every micro-expression, every bead of sweat.
+
+*This is the story,* she thought. *He's not just running a competition. He's running a narrative.*
+
+The Accountant materialized beside her again. "I've secured twelve votes for a bloc," he said quietly. "We'll rotate protection—each day, the bloc votes as a unit for the strongest member. We can't all survive, but we can ensure the bloc controls who does."
+
+"And Dax?"
+
+The Accountant's glasses caught the floodlights, obscuring his eyes. "Dax is a liability. He's charismatic, but charisma is a currency that devalues quickly when people realize they've been scammed. The bloc can't trust him."
+
+Mara looked at the man who had walked through a bay of sharks. He was standing alone now, the crowd parting around him like water around a stone. His grin had returned, but it was different—harder, sharper, a blade wrapped in silk. He'd already accepted his fate and was looking for the angle.
+
+Their eyes met across the salt flats. Dax raised his empty hands, palms up, a gesture of surrender that was also an invitation. *Come talk to me,* the gesture said. *I have something you need.*
+
+Mara didn't move.
+
+The final votes were cast. The billionaire's screen went dark for a moment, then flickered back to life with the tally displayed in stark white letters.
+
+Soledad Reyes: 23 stones.
+
+The Stranger: 19 stones.
+
+Greta: 12 stones.
+
+The Accountant: 9 stones.
+
+Caleb: 7 stones.
+
+Mara Cole: 2 stones.
+
+Little Wing: 1 stone.
+
+Dax Okonkwo: 0 stones.
+
+The billionaire's voice was almost gentle when he spoke. "The contestant with the most stones is Soledad Reyes. She is granted immunity for the next seven days. She cannot be voted into the ocean, cannot be challenged, cannot be touched."
+
+Soledad's smile was a blade.
+
+"The contestant with the fewest stones—" The billionaire paused, letting the silence stretch. The drones hovered closer, their red eyes drinking in every reaction. "—is Dax Okonkwo."
+
+Dax didn't flinch. He'd known. He'd seen the empty urn, done the math, accepted the verdict. But Mara saw his hand tremble, just slightly, at his side.
+
+"The rules of the elimination are simple," the billionaire continued. "Dax will be taken to the lighthouse. At dawn, he will be released into the ocean. If he survives until the sun clears the horizon, he may return to the game. If he does not—" The screen showed a shark, jaws wide, teeth gleaming. "—he becomes part of Erebus."
+
+Two masked figures emerged from the darkness, their white suits glowing under the floodlights. They moved toward Dax with the mechanical precision of drones given human form.
+
+Dax held up a hand. "Wait."
+
+The masked figures stopped.
+
+Dax turned to face the crowd, his eyes sweeping across the faces of the people he'd charmed, manipulated, and betrayed. When he spoke, his voice carried across the salt flats with the ease of a born performer.
+
+"Before I go, I want to tell you something. Each of you." He smiled—that familiar, infuriating, magnetic smile. "You think you know the game. You think you understand the rules. But the billionaire just showed you his hand, and none of you saw it."
+
+He pointed at the screen. "He told you the strongest link is kept. He told you the weakest is eliminated. But that's a lie. The real rule of Erebus is simpler than that." He paused, letting the silence build. "The real rule is: the person who controls the story controls the game."
+
+The masked figures closed in. Dax didn't resist. He let them take his arms, let them lead him toward the lighthouse. But as he passed Mara, he leaned close, his voice barely a whisper.
+
+"I'm not going to die tonight. And when I come back, I'm going to remember every single face that voted for me."
+
+Mara watched him go. The lighthouse's red eye pulsed against the darkening sky, a heartbeat of doom.
+
+The Accountant stepped beside her. "He's not wrong, you know. About the story."
+
+"No," Mara said. "He's not."
+
+She looked at Soledad, who was already accepting congratulations, already building her court, already becoming the new center of power. She looked at the stranger, who was watching the lighthouse with an expression Mara couldn't read. She looked at Little Wing, who was staring at her own single stone—the vote cast by a teenage boy who'd called her the weakest.
+
+"Tomorrow," Mara said, "we start writing our own story."
+
+The lighthouse began to blink faster.
+
+And somewhere in the dark water beyond the reef, something large and patient circled, waiting for dawn.
+
 ---
 
